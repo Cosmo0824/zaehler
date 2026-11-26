@@ -1,0 +1,95 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #121826;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+#timer {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 0 auto 30px;
+}
+
+#timer h2 {
+    font-size: 42px;
+    margin: 0 0 20px;
+}
+
+#personen {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto 30px;
+}
+
+.person {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+}
+
+.person h2 {
+    font-size: 23px;
+}
+
+.person p {
+    font-size: 17px;
+}
+
+button {
+    border: none;
+    padding: 12px 18px;
+    margin: 5px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #334155;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #475569;
+}
+
+#gesamt {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 30px auto;
+    border: 1px solid #334155;
+}
+
+#gesamt p {
+    font-size: 18px;
+}
+
+#addPersonButton {
+    background-color: #2563eb;
+}
+
+#addPersonButton:hover {
+    background-color: #1d4ed8;
+}

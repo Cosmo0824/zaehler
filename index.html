@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personen-Zähler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Personen-Zähler</h1>
+
+    <div id="timer">
+        <h2 id="timerAnzeige">00:00</h2>
+        <button id="startButton">Start</button>
+        <button id="stopButton">Stopp</button>
+        <button id="resetButton">Zurücksetzen</button>
+    </div>
+
+    <div id="personen"></div>
+
+    <button id="addPersonButton">
+        Person hinzufügen
+    </button>
+
+    <div id="gesamt">
+        <h2>Gesamtübersicht</h2>
+        <p>Gesamtanzahl: <span id="gesamtAnzahl">0</span></p>
+        <p>Durchschnitt pro Minute: <span id="gesamtDurchschnitt">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
